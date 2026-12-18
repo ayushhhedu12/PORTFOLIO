@@ -2,7 +2,6 @@
 # Ayush Singh - Portfolio
 
 Hi, I'm Ayush. I build AI & Web Apps.
-
 ## My Projects
 
 ### 1. AI Dubai Interviewer
